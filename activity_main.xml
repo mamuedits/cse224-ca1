@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:padding="20dp">
+
+    <ImageView
+        android:id="@+id/netflixLogo"
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"
+        android:src="@drawable/netflix_logo" />
+
+    <TextView
+        android:id="@+id/signin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sign In"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:paddingLeft="5dp"
+        android:layout_below="@id/netflixLogo"
+        android:layout_marginTop="40dp" />
+
+
+    <EditText
+        android:id="@+id/username"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Username"
+        android:padding="15dp"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#AAAAAA"
+        android:background="#696969"
+        android:layout_below="@id/signin"
+        android:layout_marginTop="40dp" />
+
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Password"
+        android:padding="15dp"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#AAAAAA"
+        android:inputType="textPassword"
+        android:background="#696969"
+        android:layout_below="@id/username"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/btn"
+        android:layout_width="310dp"
+        android:layout_height="55dp"
+        android:text="Sign In"
+        android:textSize="18sp"
+        android:background="#E50914"
+        android:textColor="#FFFFFF"
+        android:layout_below="@id/password"
+        android:layout_marginTop="30dp" />
+
+    <ImageView
+        android:id="@+id/finger"
+        android:layout_width="55dp"
+        android:layout_height="55dp"
+        android:src="@drawable/finger"
+        android:tint="#000000"
+        android:background="#E50914"
+        android:layout_alignTop="@id/btn"
+        android:layout_alignParentEnd="true"/>
+
+    <TextView
+        android:id="@+id/user"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_marginTop="15dp"
+        android:layout_below="@id/btn" />
+
+    <TextView
+        android:id="@+id/pass"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_alignTop="@id/user"
+        android:layout_alignParentEnd="true"/>
+
+    <TextView
+        android:id="@+id/Remember"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Remember me"
+        android:textColor="#FFFFFF"
+        android:layout_below="@id/btn"
+        android:layout_marginTop="80dp" />
+
+
+    <TextView
+        android:id="@+id/helpText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Need help?"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:layout_alignParentRight="true"
+        android:layout_alignBaseline="@id/Remember" />
+
+    <TextView
+        android:id="@+id/facebookLogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Login with Facebook"
+        android:textColor="#AAAAFF"
+        android:textSize="16sp"
+        android:layout_below="@id/Remember"
+        android:layout_marginTop="25dp" />
+
+</RelativeLayout>
